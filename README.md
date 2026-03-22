@@ -3,7 +3,7 @@
 ## Executive Summary
 
 This project delivers a structured SQL-based analysis of employee attrition patterns using IBM's HR Analytics dataset. The analysis surfaces key workforce insights across compensation, department performance, and attrition drivers — providing the analytical foundation for data-driven talent retention decisions.
-
+[data : https://www.kaggle.com/datasets/pavansubhasht/ibm-hr-analytics-attrition-dataset]
 ---
 
 ## Business Objectives
@@ -184,6 +184,6 @@ GROUP BY OverTime;
 
 Built as part of a data analytics portfolio targeting business intelligence and people analytics roles. Queries designed to reflect the kind of workforce analysis conducted at enterprise organizations — translating raw HR data into decision-ready insights.
 
-**Author:** [Your Name]  
-**LinkedIn:** [Your LinkedIn URL]  
+**Author:** Himani Garg  
+**LinkedIn:** (https://www.linkedin.com/in/himani-garg-0a94571b2/)
 **Tools:** MySQL 8.0, DB Fiddle, GitHub
